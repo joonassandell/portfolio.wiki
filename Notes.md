@@ -1,4 +1,4 @@
-# Various notes
+## Various notes
 
 - There are slight details applied for iPhone mobile safari. Especially to make the site look better when the "Tab Bar" is used in the iOS Safari settings (I think it's default).
 - During loading (`is-loading` class and effect in `App.tsx`) prevents user from scrolling when Splash screen is visible. Class `is-loading` also prevents possible overflow jumps caused by initial scrollbar.
@@ -10,7 +10,7 @@
 - If using repeating useInView (`const inView = useInView(ref, 0, false)`) then `animate` prop should be triggered like so `animate={inView ? 'animate' : ''}`. It doesn't work e.g. with `animate={inView ? 'animate' : false}` or `animate={inView && 'animate'}`
 - Usage of `var(--vh)` ("viewport height" which contains window height) exists to prevent possible layout jumps in mobile. Jumps could happen `100vh` is used instead. Should consider the new viewport units at some point.
 
-# About template transition and AnimatePresence
+## About template transition and AnimatePresence
 
 Template transitions have been tested like in [this article](https://www.notion.so/joonassandell/Next-js-Page-Transitions-with-Framer-Motion-Max-Schmitt-ca79b293fcc54adab0f197a53b7833ad?pvs=4) with `mode="popLayout"`: see the stripped example below. It worked, however, it created issues with the locomotive-scroll resetting the scroll position (removing the transform from `<div className="Template-inner" data-s-section />`) for the exiting page which is why the current implementation still exists. If the popLayout needs to be added for some reason, the scroll position probably needs to be forced e.g. w/ [WebKitCSSMatrix](https://stackoverflow.com/questions/42267189/how-to-get-value-translatex-by-javascript).
 
