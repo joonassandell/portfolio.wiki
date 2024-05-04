@@ -1,5 +1,3 @@
-## Links
-
 Bunch of essential links related to this project.
 
 - [Vercel System Environment Variables](https://vercel.com/docs/concepts/projects/environment-variables/system-environment-variables)
