@@ -1,7 +1,7 @@
 ## Deployment
 
 - Only `production` and `development` (preview) branches are deployed. Set with `vercel.deploy.sh`.
-- `urlState` fn needs the origin url (`NEXT_PUBLIC_ORIGIN`) which needs to match the domain it's used in. Couldn't figure out how to get the origin (= protocol & domain) server side so the env variable was created. `NEXT_PUBLIC_ORIGIN` is set in `next.config.mjs` to set working origins for each type of deployment. **Branch up-to-date urls don't set this properly by design, instead, view the unique URLs**.
+- `urlState` fn needs the origin url (`NEXT_PUBLIC_ORIGIN`) which needs to match the domain it's used in. Couldn't figure out how to get the origin (= protocol & domain) server side so the env variable was created. `NEXT_PUBLIC_ORIGIN` is set in `next.config.mjs` to set working origins for each type of deployment in Vercel. **Branch up-to-date urls don't set this properly by design, instead, view the unique URLs**.
 
 ## Various notes
 
