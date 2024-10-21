@@ -14,6 +14,10 @@
 - If using repeating useInView (`const inView = useInView(ref, 0, false)`) then `animate` prop should be triggered like so `animate={inView ? 'animate' : ''}`. It doesn't work e.g. with `animate={inView ? 'animate' : false}` or `animate={inView && 'animate'}`
 - Usage of `var(--vh)` ("viewport height" which contains window height) exists to prevent possible layout jumps in mobile. Jumps could happen `100vh` is used instead. Should consider the new viewport units at some point.
 - https://github.com/locomotivemtl/locomotive-scroll/issues/353
+- In `Hero.tsx` files there are multiple units (vw, %, rem) used to position elements to proper locations. I'm mentioning this because it might look confusing at first why some elements use percentages and other viewport units.
+  - Viewport units (almost always `vw`) are used when the elements position/dimensions should change based on the viewport
+  - Percentages (`%`) are used when the element's position should be relative to the Hero's or parent element's dimensions
+  - Rems (`rem`) are used to keep the element in somewhat (note that the root font size scales) static position 
 
 ## Template transition and AnimatePresence
 
