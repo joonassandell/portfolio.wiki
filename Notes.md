@@ -5,8 +5,6 @@
 
 ## Various notes
 
-- There are slight details applied for iPhone mobile safari. Especially to make the site look better when the "Tab Bar" is used in the iOS Safari settings (I think it's default)
-- During loading (`is-loading` class and effect in `App.tsx`) prevents user from scrolling when Splash screen is visible
 - Exit animations work in in `Template.jsx` because `App.jsx` contains `AnimatePresence`
 - `Splash.jsx` has CSS animation as starting animation so that it triggers faster. This is especially visible with slow connections. Critical CSS makes this possible
 - In `Hero.tsx` files there are multiple units (vw, %, rem) used to position elements to proper locations. I'm mentioning this because it might look confusing at first why some elements use percentages and other viewport units
